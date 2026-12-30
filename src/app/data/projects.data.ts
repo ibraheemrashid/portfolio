@@ -76,8 +76,6 @@ export const PROJECTS: Project[] = [
       'projects/siyam-o-salah/3.png',
       'projects/siyam-o-salah/4.png',
       'projects/siyam-o-salah/5.png',
-      'projects/siyam-o-salah/6.png',
-      'projects/siyam-o-salah/7.png',
       'projects/siyam-o-salah/8.png'
     ]
   },

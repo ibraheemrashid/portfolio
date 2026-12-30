@@ -9,6 +9,10 @@
 
         <div class="detail-hero__ctas" appReveal>
           <a [href]="p.github" target="_blank" rel="noopener" class="btn btn--primary" appMagnetic>View on GitHub</a>
+          @if (p.slug === 'siyam-o-salah') {
+            <!-- TODO: replace with the Play Store listing URL once published -->
+            <span class="btn btn--outline" aria-disabled="true" title="Coming soon to Google Play">Download on Play Store · Soon</span>
+          }
           @if (p.live) {
             <a [href]="p.live" target="_blank" rel="noopener" class="btn btn--outline">Visit live site</a>
           }
