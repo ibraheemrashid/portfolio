@@ -39,9 +39,7 @@ export const PROJECTS: Project[] = [
       "Delivered a modern, maintainable, and scalable web platform that significantly improved the organisation's digital presence. The new architecture simplifies future feature development, supports backend integration, and provides a polished user experience across devices.",
     stack: ['Angular', 'TypeScript', 'HTML5', 'SCSS', 'JavaScript', ],
     status: 'Completed · awaiting publish',
-    // NOTE: update this to the specific repo URL if this project lives in its own repository.
-    github: 'https://github.com/ibraheemrashid',
-    // NOTE: add the new URL here once the redesign actually goes live, e.g. live: 'https://www.jahjk.org/'
+    github: 'https://github.com/ibraheemrashid/jahjk',
     cover: 'projects/jamiat-ahl-e-hadees/cover.png',
 
     screenshots: [
@@ -52,27 +50,35 @@ export const PROJECTS: Project[] = [
   {
     slug: 'siyam-o-salah',
     title: 'Siyam-o-Salah',
-    tagline: 'A prayer & fasting companion built for year-round use, not just Ramadan.',
+    tagline: 'A compact prayer & fasting companion — the pillars, without the clutter.',
     summary:
-      'A React Native app that works out prayer and fasting times right on the phone — no server involved — and reminds you when to eat and when to stop.',
+      'A React Native app that calculates prayer and fasting times entirely on the phone, wakes you for Suhoor, counts down to Iftaar, and keeps the whole Ramadan day in one calm place.',
     problem:
-      "Users often rely on multiple applications for prayer times, Qibla direction, Islamic calendar, and religious utilities. The objective was to consolidate these services into one intuitive application while ensuring accurate location-based calculations and a smooth mobile experience.",
+      "Most prayer apps are packed dashboards — ads, feeds, and sections nobody opens. Siyam-o-Salah was built the other way: a compact companion covering the daily pillars well, with times that match the user's own masjid and alarms that fire every day without the app being opened.",
     approach: [
-      "Built the first version in React Native (Expo) as a deliberate first step outside native Android.",
-      "Calculated every prayer and fasting time — Fajr through Isha, Sehri, Iftaar — on-device using the Jean Meeus astronomical algorithms, so the app works fully offline with no external API calls.",
-      "Hit a wall on iOS notifications: the standard libraries need Apple's Push Notifications entitlement, which requires a paid developer account. Wrote a small native Objective-C module that talks directly to UNUserNotificationCenter instead, scheduling Sehri and Iftaar alarms without needing that entitlement at all.",
-      "Rounded it out with a full monthly fasting timetable, ten calculation methods (MWL, ISNA, Umm al-Qura, and others), GPS-based location with manual override, a light/dark theme that can sync with the system."
+      "Built in React Native (Expo), upgraded to SDK 54 / React Native 0.81, with a custom mint-and-deep-green design system across light, dark, and system themes.",
+      "Every prayer and fasting time — Fajr through Isha, Suhoor, Iftaar — is calculated on-device with Jean Meeus astronomical algorithms, fully offline. Twenty calculation methods (Karachi, MWL, Umm al-Qura, Tehran, and more), Hanafi/Shafi Asr choice, and a Hijri date adjustment for local moon sighting.",
+      "Location is exact: GPS or place search resolves to precise coordinates and the correct IANA timezone offline, so checking another city shows that city's own times, labelled with its timezone.",
+      "Native Android alarm engine: full-screen swipe-up alarms for Suhoor (one hour before it ends) and Iftaar, per-prayer alarms with customisable iqamah offsets, scheduled 14 days ahead and restored after reboot. Alarm screens carry authentic Qur'anic verses and sahih hadith in Arabic with English meaning and sources.",
+      "Two home-screen widgets — a compact countdown that rolls from next prayer to Iftaar to Suhoor on its own, and a large one with all five prayer times — plus a shareable Ramadan timetable image, an astrolabe-style Qibla compass, and a Tasbeeh counter with Arabic preset adhkar.",
+      "Something no other prayer app shows: Zakat calculated on real-time gold and silver values, in a currency you choose — nisab worked out on both metals at today's rates, not a static table.",
+      "First-launch guided setup covers location, calculation method, Imam, masjid timings, and Ramadan date, so the app is correct for the user's own masjid from day one."
     ],
     outcome:
-      "A fully offline prayer and fasting companion built for year-round use, not just Ramadan. Currently in active development for iOS, with Android support, an App Store release, and Qibla direction on the roadmap.",
-    stack: ['React Native (Expo)', 'JavaScript', 'Kotlin', 'Swift', 'React Navigation', 'Objective-C++', 'AsyncStorage',],
-    status: 'In active development · iOS & Android',
+      "A polished, ad-free prayer and fasting companion in final testing, heading to Google Play ahead of Ramadan 2027, with an iPhone version in development alongside.",
+    stack: ['React Native (Expo)', 'JavaScript', 'Kotlin', 'Objective-C', 'AsyncStorage'],
+    status: 'Final testing · Google Play launch January 2027',
     github: 'https://github.com/ibraheemrashid/SiyamoSalah',
     cover: 'projects/siyam-o-salah/cover.png',
     screenshots: [
       'projects/siyam-o-salah/1.png',
       'projects/siyam-o-salah/2.png',
-      'projects/siyam-o-salah/3.png'
+      'projects/siyam-o-salah/3.png',
+      'projects/siyam-o-salah/4.png',
+      'projects/siyam-o-salah/5.png',
+      'projects/siyam-o-salah/6.png',
+      'projects/siyam-o-salah/7.png',
+      'projects/siyam-o-salah/8.png'
     ]
   },
   {

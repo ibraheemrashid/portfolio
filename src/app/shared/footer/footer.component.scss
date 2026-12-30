@@ -1,7 +1,12 @@
 .footer {
   border-top: 1px solid var(--line);
-  padding: 28px 0;
+  /* Extra bottom room: the fixed back-to-top button sits in this
+     padding at narrow widths instead of covering the copyright. */
+  padding: 28px 0 96px;
   background: var(--mist);
+}
+@media (min-width: 900px) {
+  .footer { padding-bottom: 28px; }
 }
 .footer__row {
   display: flex;
