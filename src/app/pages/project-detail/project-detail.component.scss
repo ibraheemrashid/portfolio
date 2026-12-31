@@ -14,6 +14,19 @@
   align-items: center;
 }
 .detail-hero .heading-xl { margin: 10px 0 14px; }
+.detail-hero__title-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.detail-hero__title-logo {
+  height: 72px;
+  width: auto;
+}
+:host-context([data-theme='dark']) .detail-hero__title-logo {
+  filter: invert(1);
+}
 /* Match the teal status accent on project cards */
 .detail-hero__status { color: var(--teal); }
 .detail-hero__ctas {

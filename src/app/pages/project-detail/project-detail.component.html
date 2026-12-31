@@ -4,7 +4,12 @@
       <div class="detail-hero__content">
         <a routerLink="/projects" class="back-link link-underline">← All projects</a>
         <span class="eyebrow detail-hero__status">{{ p.status }}</span>
-        <h1 class="heading-xl" appReveal>{{ p.title }}</h1>
+        <div class="detail-hero__title-row" appReveal>
+          <h1 class="heading-xl">{{ p.title }}</h1>
+          @if (p.slug === 'siyam-o-salah') {
+            <img class="detail-hero__title-logo" src="projects/siyam-o-salah/logo-black.png" alt="Siyam-o-Salah logo" />
+          }
+        </div>
         <p class="lede" appReveal>{{ p.tagline }}</p>
 
         <div class="detail-hero__ctas" appReveal>
