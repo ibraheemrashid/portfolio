@@ -34,7 +34,7 @@
         }
       </div>
 
-      <div class="detail-hero__cover" [appReveal]="120">
+      <div class="detail-hero__cover" [class.detail-hero__cover--mint]="p.slug === 'siyam-o-salah'" [appReveal]="120">
         <app-shot [src]="p.cover" [alt]="p.title + ' cover'"></app-shot>
       </div>
     </div>
