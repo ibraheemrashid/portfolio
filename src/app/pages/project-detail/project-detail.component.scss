@@ -23,6 +23,10 @@
 .detail-hero__title-logo {
   height: 72px;
   width: auto;
+  border: 1.5px solid #a8c8c0;
+  border-radius: 12px;
+  padding: 6px;
+  background: #fff;
 }
 :host-context([data-theme='dark']) .detail-hero__title-logo {
   filter: invert(1);
