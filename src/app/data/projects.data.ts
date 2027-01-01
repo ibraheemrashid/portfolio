@@ -62,6 +62,7 @@ export const PROJECTS: Project[] = [
       "Native Android alarm engine: full-screen swipe-up alarms for Suhoor (one hour before it ends) and Iftaar, per-prayer alarms with customisable iqamah offsets, scheduled 14 days ahead and restored after reboot. Alarm screens carry authentic Qur'anic verses and sahih hadith in Arabic with English meaning and sources.",
       "Two home-screen widgets — a compact countdown that rolls from next prayer to Iftaar to Suhoor on its own, and a large one with all five prayer times — plus a shareable Ramadan timetable image, an astrolabe-style Qibla compass, and a Tasbeeh counter with Arabic preset adhkar.",
       "Something no other prayer app shows: Zakat calculated on real-time gold and silver values, in a currency you choose — nisab worked out on both metals at today's rates, not a static table.",
+      "Full English and Urdu support: the entire app — every screen, alarm, notification, and widget — works in English or اردو, set in proper Nastaliq and laid out right-to-left, while prayer times stay in English so they're always quick to read.",
       "First-launch guided setup covers location, calculation method, Imam, masjid timings, and Ramadan date, so the app is correct for the user's own masjid from day one."
     ],
     outcome:
